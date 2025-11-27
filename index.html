@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30-Day Plastic-Free Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>🌱 30-Day Plastic-Free Challenge</h1>
+        <p>Complete your task each day and track your plastic-free journey.</p>
+
+        <div id="calendar"></div>
+
+        <div class="log-section">
+            <h2>Plastic Usage Log</h2>
+            <label>Plastic items used today:</label>
+            <input type="number" id="plasticCount" min="0" value="0">
+            <button onclick="saveLog()">Save</button>
+
+            <p id="logMessage"></p>
+        </div>
+
+        <div class="progress">
+            <h2>Your Progress</h2>
+            <p id="progressText">0/30 days completed</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
